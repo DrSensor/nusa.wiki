@@ -2,12 +2,14 @@
 
 ### Reactive Computation
 
-#### in Nusa
+#### unidirectional
+
+##### in Nusa
 ```html
 <input ~ .value="(a,b)~>ret:call">
 ```
 
-#### in JS (mostly)
+##### in JS (mostly)
 ```jsx
 const result = computed(
   () => call(a.value, b.value)
@@ -15,13 +17,13 @@ const result = computed(
 <input value={result}/>
 ```
 
-#### in SolidJS
+##### in SolidJS
 ```jsx
 const result = () => call(a(), b());
 <input value={result()}/> // dunno if it can be inlined 🤔
 ```
 
-#### in Svelte
+##### in Svelte
 ```svelte
 <script>
 $: value = call(a. b)

@@ -1,48 +1,71 @@
-## Nusa micro-syntax vs JS fine-grained reactivity
+# Nusa micro-syntax vs JS fine-grained reactivity
 
-### Reactive Computation
+## Reactive Computation
 
-#### unidirectional
+### unidirectional
 
-##### in Nusa
+#### in Nusa
 ```html
-<input ~ .value="(a,b)~>ret:call">
+<input ~ .value="(foo,bar)~>ret:call">
 ```
 
-##### in JS (mostly)
+#### in JS (mostly)
 ```jsx
 const result = computed(
-  () => call(a.value, b.value)
+  () => call(foo.value, bar.value)
 );
 <input value={result}/>
 ```
 
-##### in SolidJS
+#### in SolidJS
 ```jsx
-const result = () => call(a(), b());
+const result = () => call(foo(), bar());
 <input value={result()}/> // dunno if it can be inlined 🤔
 ```
 
-##### in Svelte
+#### in Svelte
 ```svelte
 <script>
-$: value = call(a. b)
+$: value = call(foo. bar)
 </script>
 <input {value}>
 ```
+
+### bidirectional
+
+#### in Nusa
+```html
+<input ~ .value="(foo,bar)<~>ret:call" @change=call>
+```
+
+#### in JS (mostly)
+```jsx
+const listen = (event) => {
+  const ret = call(event.target.value)
+  untrack(() => {
+    foo.value = bar.value = ret
+  })
+  event.target.value = ret
+};
+const result = computed(() => 
+  call(foo.value, bar.value)
+);
+<input value={result} onchange={listen}/>
+```
+
 
 ## Side Effect
 
 #### in Nusa
 ```html
-<input ~ .value="(a,b)~>call">
+<input ~ .value="(foo,bar)~>call">
 ```
 
 #### in JS (vanilla)
 ```js
 const input = document.querySelector("input")
 effect(current => {
-  call(a.value, b.value)
-  input.value = current // value either a or b, depend on which are changed 
+  call(foo.value, bar.value)
+  input.value = current // value can be either foo or bar, depend on which signal are changed 
 })
 ```

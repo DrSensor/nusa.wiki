@@ -1,5 +1,40 @@
 # Nusa micro-syntax vs JS fine-grained reactivity
 
+## Data Binding
+
+### single value
+Change `input.value` to `foo` when it's changed.
+
+#### in Nusa
+```html
+<input ~ .value="foo">
+```
+
+### multiple value
+Change `input.value` to `foo` or `bar` if one of them are changed.
+
+#### in Nusa
+```html
+<input ~ .value="foo bar">
+```
+
+
+## Data Flow
+
+#### in Nusa
+```html
+<input ~ .value="foo~>bar">
+<!-- or -->
+<input ~ .value="bar<~foo">
+```
+
+#### in JS (mostly)
+```jsx
+effect(() => { bar.value = foo.value });
+<input value={bar}/>
+```
+
+
 ## Reactive Computation
 
 ### unidirectional
@@ -7,9 +42,7 @@
 #### in Nusa
 ```html
 <input ~ .value="(foo,bar)~>ret:call">
-```
-or
-```html
+<!-- or -->
 <input ~ .value="ret:call<~(foo,bar)">
 ```
 
@@ -40,9 +73,7 @@ $: value = call(foo. bar)
 #### in Nusa
 ```html
 <input ~ .value="(foo,bar)<~>ret:call" @change=call>
-```
-or
-```html
+<!-- or -->
 <input ~ .value="ret:call<~>(foo,bar)" @change=call>
 ```
 
@@ -67,9 +98,7 @@ const result = computed(() =>
 #### in Nusa
 ```html
 <input ~ .value="(foo,bar)~>call">
-```
-or
-```html
+<!-- or -->
 <input ~ .value="call<~(foo,bar)">
 ```
 

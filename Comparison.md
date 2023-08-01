@@ -1,4 +1,4 @@
-## Nusa micro-syntax vs JS fine-grained reactive framework
+## Nusa micro-syntax vs JS fine-grained reactivity
 
 ### Reactive Computation
 
@@ -24,7 +24,23 @@ const result = () => call(a(), b());
 #### in Svelte
 ```svelte
 <script>
-$: value = a + b
+$: value = call(a. b)
 </script>
 <input {value}>
+```
+
+## Side Effect
+
+#### in Nusa
+```html
+<input ~ .value="(a,b)~>call">
+```
+
+#### in JS (vanilla)
+```ts
+const input = document.querySelector("input")
+effect((current: typeof(a|b).value) => {
+  call(a.value, b.value)
+  input.value = current // value either a or b, depend on which are changed 
+})
 ```

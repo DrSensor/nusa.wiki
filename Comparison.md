@@ -8,6 +8,10 @@
 ```html
 <input ~ .value="(foo,bar)~>ret:call">
 ```
+or
+```html
+<input ~ .value="ret:call<~(foo,bar)">
+```
 
 #### in JS (mostly)
 ```jsx
@@ -37,6 +41,10 @@ $: value = call(foo. bar)
 ```html
 <input ~ .value="(foo,bar)<~>ret:call" @change=call>
 ```
+or
+```html
+<input ~ .value="ret:call<~>(foo,bar)" @change=call>
+```
 
 #### in JS (mostly)
 ```jsx
@@ -59,6 +67,10 @@ const result = computed(() =>
 #### in Nusa
 ```html
 <input ~ .value="(foo,bar)~>call">
+```
+or
+```html
+<input ~ .value="call<~(foo,bar)">
 ```
 
 #### in JS (vanilla)

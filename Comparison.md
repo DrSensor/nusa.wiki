@@ -37,9 +37,9 @@ $: value = call(a. b)
 ```
 
 #### in JS (vanilla)
-```ts
+```js
 const input = document.querySelector("input")
-effect((current: typeof(a|b).value) => {
+effect(current => {
   call(a.value, b.value)
   input.value = current // value either a or b, depend on which are changed 
 })

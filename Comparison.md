@@ -80,7 +80,7 @@ $: value = call(foo. bar)
 
 #### in JS (mostly)
 ```jsx
-const listen = (event) => {
+function listen(event) {
   const ret = call(event.target.value)
   untrack(() => {
     foo.value = bar.value = ret

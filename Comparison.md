@@ -1,5 +1,5 @@
 # micro-syntax
-Comparison between Nusa micro-syntax vs various JS framework for reactive programming. This exclude variable/signal/listener/function declaration to bind.
+Comparison between Nusa micro-syntax vs various JS framework for reactive programming. This exclude variable/signal and function/listener declaration to bind.
 
 ## Data Binding
 

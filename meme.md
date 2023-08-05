@@ -3,3 +3,4 @@
 ![5ibxdz8t4b6c03fy7lxn](https://github.com/DrSensor/nusa/assets/4953069/3923a02e-6211-46dd-b72b-a2a86ccce067)
 ![DayAVPIWkAEu2W9](https://github.com/DrSensor/nusa/assets/4953069/85343b6e-8c6d-4153-a186-17f15e0b5f76)
 ![1500x500](https://github.com/DrSensor/nusa/assets/4953069/ca7a7acd-7b0c-4d48-bfbc-340068d9a348)
+![programmerhumor-io-java-memes-javascript-memes-336688b3e31ca2d-758x386_1](https://github.com/DrSensor/nusa/assets/4953069/e42e8f8d-6821-4b0f-a6f4-3fb8e0a7dc26)

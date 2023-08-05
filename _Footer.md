@@ -1,1 +1,0 @@
-![programmerhumor-io-java-memes-javascript-memes-336688b3e31ca2d-758x386_1](https://github.com/DrSensor/nusa/assets/4953069/e42e8f8d-6821-4b0f-a6f4-3fb8e0a7dc26)

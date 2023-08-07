@@ -56,4 +56,4 @@ TODO: modify the [wasm port](https://github.com/micropython/micropython/tree/mas
 # Parquet
 - [ ] integrate with table
 
-Hint: Perform zero-copy decompression into `./core/wasm/` memory format using [this](https://jorgecarleitao.github.io/parquet2/) crate (or others)
+Hint: Perform **zero-alloc** decompression into `./core/wasm/` memory format using [this](https://jorgecarleitao.github.io/parquet2/) crate (or others)

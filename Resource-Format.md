@@ -15,6 +15,9 @@ WIP
 ## C++
 WNYS
 
+## Nim
+WNYS
+
 ## TinyGo
 WNYS
 

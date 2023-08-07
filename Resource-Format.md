@@ -21,6 +21,9 @@ WNYS
 ## Swift
 TODO: How to use swift-wasm without standard library (no WASI)
 
+## Java
+either via JWebAssembly (preferred) or TeaVM
+
 ## Kotlin
 Note: Kotlin WASM still experimental
 

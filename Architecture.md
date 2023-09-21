@@ -1,8 +1,6 @@
-# Basic
+# Memory Layout
 
-## Memory Layout
-
-### Series
+## Series
 Each [datatype](../Data-Type) are backed by Series.
 <a href="https://www.tldraw.com/s/v2_c_Qpr92qBMl3toAMkpwet_a?viewport=-415%2C-464%2C2623%2C1317&page=page%3A4HwxL6YZVQEurrkoGaFlj">
   <picture>
@@ -13,7 +11,7 @@ Each [datatype](../Data-Type) are backed by Series.
   </picture>
 </a>
 
-### Module
+## Module
 Collection of [Series](#series). Some people call it Table.
 
 <img?

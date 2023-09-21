@@ -1,2 +1,1 @@
 [![Memory Layout](https://github.com/DrSensor/nusa/assets/4953069/bfa957a2-0676-40e8-9f79-5e4a4b2df73b)](https://www.tldraw.com/s/v2_c_VzC2pQzlYLpo5PYVhJVA9?viewport=-415%2C-464%2C2623%2C1317&page=page%3A4HwxL6YZVQEurrkoGaFlj)
-[![Memory Layout](https://github.com/DrSensor/nusa/assets/4953069/844b705f-6fc1-4923-a2e5-83e8d75d9881)](https://www.tldraw.com/s/v2_c_VzC2pQzlYLpo5PYVhJVA9?viewport=-415%2C-464%2C2623%2C1317&page=page%3A4HwxL6YZVQEurrkoGaFlj)

@@ -1,7 +1,3 @@
-# Architecture
-
-## Overview
-
 ### Memory Layout
 <a href="https://www.tldraw.com/s/v2_c_VzC2pQzlYLpo5PYVhJVA9?viewport=-415%2C-464%2C2623%2C1317&page=page%3A4HwxL6YZVQEurrkoGaFlj">
   <picture>

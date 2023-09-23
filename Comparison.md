@@ -1,5 +1,5 @@
 # micro-syntax
-Comparison between Nusa micro-syntax vs various JS framework for reactive programming. This exclude variable/signal and function/listener declaration to bind.
+Comparison between Nusa micro-syntax vs various JS framework for reactive programming. (some details like variables and functions declaration are omitted)
 
 ## Data Binding
 
@@ -42,29 +42,29 @@ effect(() => { bar.value = foo.value });
 
 #### in Nusa
 ```html
-<input ~ .value="(foo,bar)~>ret:call">
+<input ~ .value="(foo,bar)~>ret:concat">
 <!-- or -->
-<input ~ .value="ret:call<~(foo,bar)">
+<input ~ .value="ret:concat<~(foo,bar)">
 ```
 
 #### in JS (mostly)
 ```jsx
 const result = computed(
-  () => call(foo.value, bar.value)
+  () => concat(foo.value, bar.value)
 );
 <input value={result}/>
 ```
 
 #### in SolidJS
 ```jsx
-const result = () => call(foo(), bar());
+const result = () => concat(foo(), bar());
 <input value={result()}/> // dunno if it can be inlined 🤔
 ```
 
 #### in Svelte
 ```svelte
 <script>
-$: value = call(foo. bar)
+$: value = concat(foo. bar)
 </script>
 <input {value}>
 ```
@@ -73,22 +73,22 @@ $: value = call(foo. bar)
 
 #### in Nusa
 ```html
-<input ~ .value="(foo,bar)<~>ret:call" @change=call>
+<input ~ .value="(foo,bar)<~>ret:concat" @change=call>
 <!-- or -->
-<input ~ .value="ret:call<~>(foo,bar)" @change=call>
+<input ~ .value="ret:concat<~>(foo,bar)" @change=call>
 ```
 
 #### in JS (mostly)
 ```jsx
 function listen(event) {
-  const ret = call(event.target.value)
+  const ret = concat(event.target.value)
   untrack(() => {
     foo.value = bar.value = ret
   })
   event.target.value = ret
 };
 const result = computed(() => 
-  call(foo.value, bar.value)
+  concat(foo.value, bar.value)
 );
 <input value={result} onchange={listen}/>
 ```
@@ -98,16 +98,16 @@ const result = computed(() =>
 
 #### in Nusa
 ```html
-<input ~ .value="(foo,bar)~>call">
+<input ~ .value="(foo,bar)~>call:print">
 <!-- or -->
-<input ~ .value="call<~(foo,bar)">
+<input ~ .value="call:print<~(foo,bar)">
 ```
 
 #### in JS (vanilla)
 ```js
 const input = document.querySelector("input")
 effect(current => {
-  call(foo.value, bar.value)
+  print(foo.value, bar.value)
   input.value = current // value can be either foo or bar, depend on which signal are changed 
 })
 ```

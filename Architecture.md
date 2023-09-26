@@ -11,6 +11,10 @@ Each [datatype](../Data-Type) are backed by Series.
   </picture>
 </a>
 
+TODO: Each bit in UI byte can mean 2 things:
+- Instance that bind into the DOM. In this interpretation, it's possible to build highly optimized ECS system for game. However, UI update can be slow because it iterate all possible instance and compare the change.
+- Instance that has changed, if true then the DOM will get updated. 🤔
+
 ## Module
 Collection of [Series](#series). Some people call it Table.
 

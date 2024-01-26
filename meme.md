@@ -8,5 +8,6 @@
 ![Screenshot_20240125-220545](https://github.com/DrSensor/nusa/assets/4953069/a65ad669-b187-4ae4-ba6f-97ca61707740)
 ![programmerhumor-io-java-memes-javascript-memes-336688b3e31ca2d-758x386_1](https://github.com/DrSensor/nusa/assets/4953069/e42e8f8d-6821-4b0f-a6f4-3fb8e0a7dc26)
 ![1500x500](https://github.com/DrSensor/nusa/assets/4953069/ca7a7acd-7b0c-4d48-bfbc-340068d9a348)
+![image](https://github.com/DrSensor/nusa/assets/4953069/de3ae78b-1691-40e9-93d0-adeaf6650a50)
 ![F3gCxJdWwAEvsFt](https://github.com/DrSensor/nusa/assets/4953069/b068689f-b69e-473c-8a57-f793515bd5c4)
 ![image](https://github.com/DrSensor/nusa/assets/4953069/f6998b62-4ef9-474f-a634-ebf25cfc9407)

@@ -1,0 +1,1 @@
+![20240128_055622](https://github.com/DrSensor/nusa/assets/4953069/60a7ee86-2d19-4de1-aa87-94f73162f4f0)

@@ -14,7 +14,7 @@ Each [datatype](../Data-Type) are backed by Series.
 - Each bit in **NULL byte** represent an **instance that is nullable**.
 - Each bit in **UI byte** represent an **instance that bind into the DOM**. This make it possible to build highly optimized ECS system for game physics and \<canvas\> rendering. This BitSet exist because UI update can prevent fast SIMD operation (cuz it iterate all possible instance and compare the change).
 - Each bit in **RG byte** represent an **instance that is part of reactive graph**. This value is set(1) when the instance being read inside `effect` or `computed` closure. It back to be unset(0) when: the `effect.stop()` for that closure, or it's not being read when the `effect.run()`;
-- Each bit in **Dirty byte** represent an **instance that has changed**. It only set(1) if [_RG_ or _UI_] _bit_ is set while the instance value change.
+- Each 2 bit (TriState) in **Cache byte** represent **the cache state of an instance**. It only set(0x11) if [_RG_ or _UI_] _bit_ is set while the instance value change. (the algorithm is verbose, see [reactively](https://milomg.dev/2022-12-01/reactivity/) for more info)
 
 ## Module
 Collection of [Series](#series). Some people call it Table.

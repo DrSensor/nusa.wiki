@@ -11,10 +11,10 @@ Each [datatype](../Data-Type) are backed by Series.
   </picture>
 </a>
 
-- Each bit in _NULL byte_ represent an **instance that is nullable**.
-- Each bit in _UI byte_ represent an **instance that bind into the DOM**. This make it possible to build highly optimized ECS system for game physics and \<canvas\> rendering. This BitSet exist because UI update can prevent fast SIMD operation (it iterate all possible instance and compare the change).
-- Each bit in _RG byte_ represent an **instance that is part of reactive graph**. This value is set(1) when the instance being read inside `effect` or `computed` closure. It back to being unset(0) only when `effect.stop()` and/or it's not being read when the `effect.run()`
-- Each bit in _Dirty byte_ represent an **instance that has changed**. It only set(1) if _RG bit_ is set while the instance value change.
+- Each bit in **NULL byte** represent an **instance that is nullable**.
+- Each bit in **UI byte** represent an **instance that bind into the DOM**. This make it possible to build highly optimized ECS system for game physics and \<canvas\> rendering. This BitSet exist because UI update can prevent fast SIMD operation (it iterate all possible instance and compare the change).
+- Each bit in **RG byte** represent an **instance that is part of reactive graph**. This value is set(1) when the instance being read inside `effect` or `computed` closure. It back to being unset(0) only when `effect.stop()` and/or it's not being read when the `effect.run()`
+- Each bit in **Dirty byte** represent an **instance that has changed**. It only set(1) if _RG bit_ is set while the instance value change.
 
 ## Module
 Collection of [Series](#series). Some people call it Table.

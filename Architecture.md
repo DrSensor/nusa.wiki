@@ -22,5 +22,5 @@ Collection of [Series](#series). Some people call it Table.
 <img?
 
 ## Glossary
-- BitSet - memory efficient array boolean. Each index only has 1 bit.
+- BitSet - a memory efficient array of boolean. Each index only has 1 bit.
 - TriState - like BitSet but able to hold value 0-3 on each index. Each index has 2 bit.
